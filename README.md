@@ -5,7 +5,7 @@
 <h1 align="center">Workout Plan</h1>
 
 <p align="center">
-  <em>A self-hosted workout tracker. Your gym, your data, your machine.</em><br>
+  <em>A self-hosted workout tracker. Your gym, your data, your machine.</em> 💪🏿<br>
   <img src="https://img.shields.io/badge/License-AGPL_v3-blue.svg" alt="Licence: AGPLv3">
   <img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white" alt="TypeScript">
   <img src="https://img.shields.io/badge/Docker-Compose-2496ED?logo=docker&logoColor=white" alt="Docker Compose">
@@ -24,7 +24,7 @@ change it, make it better, and use your version for years. The licence
 (AGPLv3) asks one thing back: improvements you hand out or serve to
 others stay public, so the next dad gets them too.
 
-## 🏋️ What it is
+## 🏋🏿‍♂️ What it is
 
 A workout tracker that runs entirely on your own machine. One less
 account, one less subscription, no data leaving the house.
