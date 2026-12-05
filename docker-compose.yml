@@ -1,0 +1,13 @@
+services:
+  workout-ts:
+    build: .
+    image: workout-plan-ts:latest
+    container_name: workout-ts
+    ports:
+      - "8081:8080"
+    volumes:
+      # Your data lives here, on the host — the state file and
+      # the form photos. Rebuild or replace the container and
+      # none of it moves.
+      - ./data:/data
+    restart: unless-stopped

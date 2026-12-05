@@ -1,0 +1,6 @@
+node_modules/
+dist/
+dist-client/
+data/
+boot.log
+*.log

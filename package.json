@@ -1,0 +1,13 @@
+{
+  "description": "Workout Plan - a self-hosted workout tracker: a 3-day plan, a tap-through Train mode with plate math, and a session history. TypeScript end to end, zero runtime dependencies.",
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.0"
+  },
+  "name": "workout-plan-ts",
+  "scripts": {
+    "build": "tsc -p tsconfig.server.json && tsc -p tsconfig.client.json && cp dist-client/client/app.js static/app.js && sed -i '/Object.defineProperty(exports, \"__esModule\"/d' static/app.js",
+    "start": "node dist/server/server.js"
+  },
+  "version": "1.0.0"
+}

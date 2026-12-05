@@ -1,0 +1,170 @@
+{
+  "history": [],
+  "plan": [
+    {
+      "exercises": [
+        {
+          "id": "d1-bench",
+          "kind": "barbell",
+          "name": "Barbell Bench Press",
+          "notes": "Main lift \u2014 5x5 at your top weight, starting weight, adjust to your level",
+          "photoURL": "/photos/bench.webp",
+          "reps": "5",
+          "restSeconds": 60,
+          "sets": 5,
+          "weight": 95
+        },
+        {
+          "id": "d1-chest-press",
+          "kind": "machine",
+          "name": "Machine Chest Press",
+          "notes": "Machine isolation \u2014 starting weight, adjust to your level",
+          "photoURL": "/photos/chest-press.jpg",
+          "reps": "10-12",
+          "restSeconds": 60,
+          "sets": 3,
+          "weight": 100
+        },
+        {
+          "id": "d1-pec-deck",
+          "kind": "machine",
+          "name": "Pec Deck Fly",
+          "notes": "Machine isolation \u2014 starting weight",
+          "photoURL": "/photos/pec-deck.webp",
+          "reps": "12-15",
+          "restSeconds": 60,
+          "sets": 2,
+          "weight": 90
+        },
+        {
+          "id": "d1-pushdown",
+          "kind": "machine",
+          "name": "Triceps Pushdown",
+          "notes": "Machine isolation (cable) \u2014 starting weight",
+          "photoURL": "/photos/pushdown.png",
+          "reps": "10-12",
+          "restSeconds": 60,
+          "sets": 2,
+          "weight": 50
+        },
+        {
+          "id": "d1-bike",
+          "kind": "bike",
+          "name": "Stationary Bike",
+          "notes": "Finisher \u2014 easy spin",
+          "photoURL": "/photos/bike.jpg",
+          "reps": "12 min",
+          "restSeconds": 0,
+          "sets": 1,
+          "weight": 0
+        }
+      ],
+      "focus": "Bench main lift \u00b7 machine isolation \u00b7 bike",
+      "id": "day-1",
+      "title": "Day 1 \u2014 Push"
+    },
+    {
+      "exercises": [
+        {
+          "id": "d2-squat",
+          "kind": "barbell",
+          "name": "Back Squat",
+          "notes": "Main lift \u2014 5x5 at your top weight, starting weight, adjust to your level",
+          "photoURL": "/photos/squat.webp",
+          "reps": "5",
+          "restSeconds": 60,
+          "sets": 5,
+          "weight": 135
+        },
+        {
+          "id": "d2-leg-press",
+          "kind": "plate-machine",
+          "name": "Leg Press",
+          "notes": "Machine isolation \u2014 starting weight, adjust to your level",
+          "photoURL": "/photos/leg-press.jpg",
+          "reps": "10-12",
+          "restSeconds": 90,
+          "sets": 3,
+          "weight": 270
+        },
+        {
+          "id": "d2-leg-extension",
+          "kind": "machine",
+          "name": "Leg Extension",
+          "notes": "Machine isolation \u2014 starting weight, adjust to your level",
+          "photoURL": "/photos/leg-extension.jpg",
+          "reps": "12",
+          "restSeconds": 60,
+          "sets": 2,
+          "weight": 90
+        },
+        {
+          "id": "d2-leg-curl",
+          "kind": "machine",
+          "name": "Leg Curl",
+          "notes": "Machine isolation \u2014 starting weight, adjust to your level",
+          "photoURL": "/photos/leg-curl.png",
+          "reps": "10-12",
+          "restSeconds": 60,
+          "sets": 3,
+          "weight": 80
+        }
+      ],
+      "focus": "Squat main lift \u00b7 machine isolation",
+      "id": "day-2",
+      "title": "Day 2 \u2014 Legs"
+    },
+    {
+      "exercises": [
+        {
+          "id": "d3-deadlift",
+          "kind": "barbell",
+          "name": "Deadlift",
+          "notes": "Main lift \u2014 5x5 at your top weight, starting weight, adjust to your level",
+          "photoURL": "/photos/deadlift.webp",
+          "reps": "5",
+          "restSeconds": 60,
+          "sets": 5,
+          "weight": 185
+        },
+        {
+          "id": "d3-pulldown",
+          "kind": "machine",
+          "name": "Lat Pulldown",
+          "notes": "Machine isolation \u2014 starting weight",
+          "photoURL": "/photos/pulldown.jpg",
+          "reps": "5",
+          "restSeconds": 60,
+          "sets": 3,
+          "weight": 120
+        },
+        {
+          "id": "d3-row",
+          "kind": "machine",
+          "name": "Seated Cable Row",
+          "notes": "Machine isolation \u2014 starting weight",
+          "photoURL": "/photos/row.webp",
+          "reps": "10-12",
+          "restSeconds": 60,
+          "sets": 3,
+          "weight": 110
+        },
+        {
+          "id": "d3-bike",
+          "kind": "bike",
+          "name": "Stationary Bike",
+          "notes": "Finisher \u2014 easy spin",
+          "photoURL": "/photos/bike.jpg",
+          "reps": "12 min",
+          "restSeconds": 0,
+          "sets": 1,
+          "weight": 0
+        }
+      ],
+      "focus": "Deadlift main lift \u00b7 machine isolation \u00b7 bike",
+      "id": "day-3",
+      "title": "Day 3 \u2014 Pull"
+    }
+  ],
+  "progress": null
+}
